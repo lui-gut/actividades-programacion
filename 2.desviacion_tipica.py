@@ -2,9 +2,8 @@
 
 print("CÁLCULO DE DESVIACIÓN TÍPICA")
 print("Ingrese los datos positivos (escriba 'fin' para terminar):")
-print()
 
-# CICLO: Pedir datos hasta que escriba 'fin'
+# Pedir datos hasta que escriba 'fin'
 
 datos = []  # Lista vacía para guardar los datos
 
@@ -28,9 +27,7 @@ while True:
     except ValueError:
         print("ERROR: Ingrese un número válido")
 
-# ==========================================
 # VALIDACIÓN: ¿Cuántos datos ingresó?
-# ==========================================
 
 n = len(datos)  # Contar cuántos datos hay en la lista
 
@@ -42,7 +39,6 @@ if n < 2:
     
 else:
     # CÁLCULO DE LA DESVIACIÓN TÍPICA
-        
     # Paso 1: Calcular media
     suma = sum(datos)
     media = suma / n
